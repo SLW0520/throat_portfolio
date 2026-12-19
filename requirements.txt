@@ -1,0 +1,12 @@
+torch>=2.4
+transformers>=4.57,<5
+accelerate>=1.0
+peft>=0.13
+bitsandbytes>=0.43
+sentencepiece
+PyYAML>=6.0
+numpy>=1.24
+scikit-learn>=1.4
+Pillow>=9.0
+openai>=1.50
+timm>=1.0

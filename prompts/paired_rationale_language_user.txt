@@ -1,0 +1,10 @@
+病例A
+位置描述：{location_a}
+图像描述：{image_description_a}
+
+病例B
+位置描述：{location_b}
+图像描述：{image_description_b}
+
+请分别给出判断依据、可观察证据、最终类别，并比较两个病例的关键差异。
+

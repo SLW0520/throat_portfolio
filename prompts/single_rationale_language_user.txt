@@ -1,0 +1,4 @@
+位置描述：{location}
+图像描述：{image_description}
+
+请输出判断依据、可观察证据和最终类别编号。

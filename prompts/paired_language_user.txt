@@ -1,0 +1,9 @@
+病例A
+位置描述：{location_a}
+图像描述：{image_description_a}
+
+病例B
+位置描述：{location_b}
+图像描述：{image_description_b}
+
+请分别输出病例A和病例B的类别编号，只输出两行数字。

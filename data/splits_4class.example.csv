@@ -1,0 +1,5 @@
+sample_id,source_index,label_id,label_name,location,image_path,image_description,split
+demo_001,1,1,1咽部良性肿瘤,咽部后壁,images/demo_001.jpg,示例文本：局部隆起，表面较光滑，边界相对清楚。,train
+demo_002,2,2,2咽部恶性肿瘤,咽侧壁,images/demo_002.jpg,示例文本：局部不规则隆起，表面欠光滑，可见糜烂表现。,train
+demo_003,3,3,3喉良性肿瘤,喉部,images/demo_003.jpg,示例文本：声门区局限性隆起，颜色与周围组织接近。,val
+demo_004,4,4,4喉恶性肿瘤,喉部,images/demo_004.jpg,示例文本：病变边界不规则，表面粗糙并伴局部溃疡。,test

@@ -1,0 +1,5 @@
+位置描述：{location}
+图像描述：{image_description}
+
+请输出类别编号。
+
