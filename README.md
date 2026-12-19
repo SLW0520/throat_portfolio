@@ -4,16 +4,7 @@
 
 > 公开仓库不包含患者数据、原始图像、API 返回的教师 JSONL、模型权重或实验输出。请只在获得数据授权的本地环境中运行训练和教师生成。
 
-## 方法概览
 
-![Framework](docs/framework.svg)
-
-1. **Image-to-description**：用视觉语言模型生成只描述可见表现的文本，不生成良恶性诊断结论。示例脚本为 `scripts/generate_descriptions_glm.py`。
-2. **Similarity-guided pair mining**：用中文 BERT 分别编码位置描述和图像描述；在 `1↔2`、`3↔4` 两个同解剖部位组内，先选位置相近的候选，再选图像描述相似度最低的异类病例。
-3. **Teacher supervision**：教师为训练病例生成 `rationale / evidence / confusable_label / distinction`，结果以 JSONL 保存。`scripts/generate_teacher.py` 带有明确的数据外发确认开关。
-4. **Pair + single rationale distillation**：训练集同时包含单病例和配对病例，损失为分类自回归损失与理由生成损失的加权和（默认 `λ=0.3`）；验证和测试只使用单病例。
-
-论文中该主线的报告结果为 `Accuracy 80.81±2.31`、`Macro-F1 72.98±1.41`（三次独立运行的均值±标准差）。这些数字是论文记录，不代表本公开模板在未提供数据和权重时可以直接复现。
 
 ## 目录
 
